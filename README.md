@@ -22,7 +22,7 @@ This frame is untested. I don't know what you're supposed to do with this inform
 
 You are expected to figure out what fasteners to use and how to fasten this chassis, if you're making this out of wood (like me).
 
-Weather sealing is recommended if you are considering driving this "apparatus" in any condition other than hot-as-balls.
+Weather sealing is recommended if you are considering "driving" this "apparatus" in any condition other than hot-as-balls.
 
 Please for the love of god wear basic protective gear when "driving" this thing. You people cannot be trusted with a plastic spork, I do not trust you to make sure that this chassis is held together correctly.
 
